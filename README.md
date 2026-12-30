@@ -28,4 +28,3 @@ page_availability, edition_match, edition_note
 
 ## Status
 Delivery charges may be estimated or unknown.
-The latest changes have not yet been tested end to end.
